@@ -397,8 +397,8 @@ Provide ONLY the tailored resume text, no additional commentary."""
         
         logger.info(f"💾 Saved job description to: {debug_file}")
         
-        # Load template
-        template_path = self.original_resume_dir / "Resume.docx"
+        # Load template from config
+        template_path = Path(self.settings.user_info.files.original_resume_path)
         if not template_path.exists():
             raise FileNotFoundError(f"Template not found: {template_path}")
         
