@@ -1,0 +1,140 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+.virtualenv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Logs
+*.log
+logs/
+app.log
+
+# Project specific - Generated files (root level, legacy)
+scraped_jobs.json
+enriched_jobs.json
+filled_application_*.json
+form_html_debug.html
+form_debug_*.png
+pre_submit_*.png
+application_screenshot_*.png
+debug_output.log
+
+# Project specific - Data directory (organized structure)
+data/screenshots/**/*
+data/applications/**/*
+data/debug/**/*
+data/logs/**/*
+!data/screenshots/.gitkeep
+!data/applications/.gitkeep
+!data/debug/.gitkeep
+!data/logs/.gitkeep
+!data/README.md
+
+# Project specific - Resumes directory
+resumes/original/**/*
+resumes/tailored/**/*
+!resumes/original/.gitkeep
+!resumes/tailored/.gitkeep
+!resumes/example_resume.txt
+
+# Legacy applications directory
+applications/
+!applications/.gitkeep
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Config file (contains personal info)
+config.json
+
+# Images (screenshots, debug)
+*.png
+*.jpg
+*.jpeg
+
+# Playwright
+.playwright/
+playwright-report/
+test-results/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.tmp
+*~
